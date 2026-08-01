@@ -3,73 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <title>Meu Portfólio</title>
 </head>
 <body>
-    <header>
-        <h1>José Erick de Souza Lira</h1>
-        <figure>
-            <img src="/IMG_6233.jpg" alt="Foto de José Erick" height="200" width="130">
-        </figure>
-        <h2>Desenvolvedor em formação</h2>
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>José Erick de Souza Lira</h1>
+                <h2>Desenvolvedor em formação</h2>
+
+                <div class="social-icons" aria-label="Redes sociais">
+                    <a class="social-icon" href="https://www.linkedin.com/in/jos%C3%A9-erick-01aa98345/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.98 3.5C4.98 4.6 4.1 5.5 2.98 5.5C1.86 5.5 0.98 4.6 0.98 3.5C0.98 2.4 1.86 1.5 2.98 1.5C4.1 1.5 4.98 2.4 4.98 3.5ZM0.98 8.98H4.98V24H0.98V8.98ZM8.98 8.98H12.78V11.1H12.84C13.42 10.02 14.88 8.86 17.08 8.86C21.34 8.86 22 11.5 22 15.86V24H17V16.86C17 14.86 16.98 12.22 14.06 12.22C11.1 12.22 10.48 14.38 10.48 16.66V24H5.48V8.98H8.98Z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a class="social-icon" href="https://github.com/dragao-verde" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.94 3.2 9.12 7.64 10.59.56.1.76-.24.76-.53 0-.26-.01-.95-.01-1.87-3.11.68-3.77-1.5-3.77-1.5-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1.01 1.72 2.65 1.22 3.3.93.1-.73.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.16-3.01-.12-.28-.5-1.42.11-2.97 0 0 .95-.3 3.12 1.15.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.45 3.12-1.15 3.12-1.15.61 1.55.23 2.69.11 2.97.72.79 1.16 1.79 1.16 3.01 0 4.29-2.62 5.24-5.11 5.52.4.34.76 1.01.76 2.04 0 1.47-.01 2.66-.01 3.02 0 .29.2.64.77.53C19.06 20.87 22.25 16.69 22.25 11.75 22.25 5.48 17.27.5 12 .5z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a class="social-icon" href="mailto:joseerickdesouzalira@gmail.com" aria-label="E-mail">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 13.065L1.5 6.75V18.75C1.5 19.992 2.508 21 3.75 21H20.25C21.492 21 22.5 19.992 22.5 18.75V6.75L12 13.065ZM12 11.25L22.5 4.5H1.5L12 11.25Z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="intro">
+                    <h3>Apresentação pessoal</h3>
+                    <p>Olá, sou José Erick.</p>
+                    <p>Desenvolvedor em formação pelo IFPB, minha trajetória na tecnologia começou no Ensino Médio Técnico e hoje se consolida no curso de
+                        Análise e Desenvolvimento de Sistemas. Natural de Cajazeiras-PB, trago comigo uma base técnica sólida construída em uma das instituições mais respeitadas
+                        da região.</p>
+                    <p>Acredito que software é feito por pessoas e para pessoas. Por isso, meu diferencial é a comunicação assertiva: busco simplificar processos
+                        complexos e construir relações colaborativas que transformam linhas de código em soluções reais.</p>
+                </div>
+
+                <!-- Botões 'Download CV' e 'Portfólio' removidos -->
+            </div>
+
+            <figure class="hero-figure">
+                <img src="IMG_6233.jpg" alt="Foto de José Erick">
+            </figure>
+        </div>
     </header>
     <main>
-        <section id="sobre-mim">
-            <h3>Apresentação pessoal</h3>
-            <p>Olá, sou José Erick.</p>
-            <p>Desenvolvedor em formação pelo IFPB, minha trajetória na tecnologia começou no Ensino Médio Técnico e hoje se consolida no curso de 
-                Análise e Desenvolvimento de Sistemas. Natural de Cajazeiras-PB, trago comigo uma base técnica sólida construída em uma das instituições mais respeitadas
-                da região.</p>
-            <p>Acredito que software é feito por pessoas e para pessoas. Por isso, meu diferencial é a comunicação assertiva: busco simplificar processos 
-                complexos e construir relações colaborativas que transformam linhas de código em soluções reais.
-            </p>
-        </section>
-        <section id="formacao-academica">
-            <h3>Formação acadêmica</h3>
-            <p><strong>Formação Principal</strong></p>
-            <ul>
-                <li>Curso Técnico Integrado em Informática | IFPB - Campus Cajazeiras | Concluído</li>
-                <li>Análise e Desenvolvimento de Sistemas | IFPB - Campus Cajazeiras | Em progresso</li>
-            </ul>
-            <p><strong>Formação Extra</strong></p>
-            <ul>
-                <li>Segurança em Tecnologia da Informação | Fundação Bradesco | Concluído</li>
-                <li>Fundamentos de Eletricidade | Programa Nacional de Aprendizado Acelerado em Tecnologia - PNAAT | Concluído</li>
-                <li>Fundamentos em Python | Programa Nacional de Aprendizado Acelerado em Tecnologia - PNAAT | Concluído</li>
-                <li>HTML e CSS: ambientes de desenvolvimento, estrutura de arquivos e tags | Alura | Concluído</li>
-                <li>Introdução a Sistemas Embarcados | Programa Nacional de Aprendizado Acelerado em Tecnologia - PNAAT | Concluído</li>
-                <li>Fundamentos de Inteligência Artificial para Sistemas Embarcados | Programa Nacional de Aprendizado Acelerado em Tecnologia - PNAAT | Concluído</li>
-            </ul>
+        <section id="formacao-academica" class="section-card-grid">
+            <div class="section-card section-title">
+                <h2>Formação acadêmica</h2>
+            </div>
+            <div class="section-card section-block">
+                <div class="section-block-content">
+                    <h3>Formação Principal</h3>
+                    <ul>
+                        <li>Curso Técnico Integrado em Informática | IFPB - Campus Cajazeiras | Concluído</li>
+                        <li>Análise e Desenvolvimento de Sistemas | IFPB - Campus Cajazeiras | Em progresso</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="section-card section-block">
+                <div class="section-block-content">
+                    <h3>Formação Extra</h3>
+                    <ul>
+                        <li>Segurança em Tecnologia da Informação | Fundação Bradesco | Concluído</li>
+                        <li>Fundamentos de Eletricidade | Programa Nacional de Aprendizado Acelerado em Tecnologia - PNAAT | Concluído</li>
+                        <li>Fundamentos em Python | Programa Nacional de Aprendizado Acelerado em Tecnologia - PNAAT | Concluído</li>
+                        <li>HTML e CSS: ambientes de desenvolvimento, estrutura de arquivos e tags | Alura | Concluído</li>
+                        <li>Introdução a Sistemas Embarcados | Programa Nacional de Aprendizado Acelerado em Tecnologia - PNAAT | Concluído</li>
+                        <li>Fundamentos de Inteligência Artificial para Sistemas Embarcados | Programa Nacional de Aprendizado Acelerado em Tecnologia - PNAAT | Concluído</li>
+                    </ul>
+                </div>
+            </div>
         </section>
         <section id="experiencias">
-            <h3>Experiências</h3>
-            <ol>
-                <li><strong>Ateliê Arte em Costura</strong></li>
-                <ul>
-                    <li>Projeto pessoal voltado para amostras de um Ateliê voltado para costura. Na aplicação contém HTML 5 bruto e CSS 3, com uma adição de um ChatBot de auxílio.</li>
-                    <li>As principais habilidades aplicadas foram lógica de programação, HTML, CSS e o treinamento do ChatBot. Além disso, o site foi posto no GitHub pages, havendo a necessidade de habilidades básicas em Git.</li>
-                    <li><a href="https://dragao-verde.github.io/atelie-arte-em-costura/">Link do Projeto</a></li>
-                </ul>
-                <li><strong>Sistema de Controle e Manuntenção</strong></li>
-                <ul>
-                    <li>Projeto em grupo voltado para aprendizagem de HTML e CSS, além de outras habilidades dentro das já faladas. É um site estático voltado amostra de serviços de uma empresa fictícia.</li>
-                    <li>As principais habilidades aplicadas foram lógica de programação, HTML e CSS. Além disso, o site foi posto no GitHub pages, havendo a necessidade de habilidades básicas em Git.</li>
-                    <li><a href="https://erickphy.github.io/Sistema-de-Controle-de-Manuten-o/index.html">Link do Projeto</a></li>
-                </ul>
-                <li><strong>Festival de Inverno</strong></li>
-                <ul>
-                    <li>Projeto em grupo voltado para aprendizagem de HTML e CSS, além de outras habilidades dentro das já faladas. É um site estático voltado amostra de eventos do Festival de Inverno que ocorre em Monte Horebe.</li>
-                    <li>As principais habilidades aplicadas foram lógica de programação, HTML e CSS. Além disso, houve a necessidade de habilidades básicas em Git.</li>
-                    <li><a href="https://github.com/JoseFSilvaa/Atividade-Avaliativa-Em-Grupo-1B-Festival-de-Inverno">Repositório do Projeto</a></li>
-                </ul>
-            </ol>
+            <div class="section-title">
+                <h2>Experiências</h2>
+            </div>
+            <div class="experience-grid">
+                <article class="experience-card">
+                    <h3>Ateliê Arte em Costura</h3>
+                    <p>Projeto pessoal voltado para amostras de um ateliê de costura, usando HTML 5 e CSS 3 com um ChatBot de auxílio.</p>
+                    <p>Principais habilidades: lógica de programação, HTML, CSS e Git para publicação no GitHub Pages.</p>
+                    <a class="experience-link" href="https://dragao-verde.github.io/atelie-arte-em-costura/">Ver projeto</a>
+                </article>
+                <article class="experience-card">
+                    <h3>Sistema de Controle e Manutenção</h3>
+                    <p>Projeto em grupo para aprendizado de HTML e CSS, construção de um site estático de apresentação de serviços.</p>
+                    <p>Principais habilidades: lógica de programação, HTML, CSS e Git para publicação no GitHub Pages.</p>
+                    <a class="experience-link" href="https://erickphy.github.io/Sistema-de-Controle-de-Manuten-o/index.html">Ver projeto</a>
+                </article>
+                <article class="experience-card">
+                    <h3>Festival de Inverno</h3>
+                    <p>Projeto em grupo focado em divulgação do evento Festival de Inverno de Monte Horebe por meio de site estático.</p>
+                    <p>Principais habilidades: HTML, CSS e colaboração em equipe.</p>
+                    <a class="experience-link" href="https://github.com/JoseFSilvaa/Atividade-Avaliativa-Em-Grupo-1B-Festival-de-Inverno">Ver repositório</a>
+                </article>
+            </div>
         </section>
     </main>
-    <footer>
-        <h3>Contato</h3>
-        <p><a href="https://www.linkedin.com/in/jos%C3%A9-erick-01aa98345/">Linkedin</a></p>
-        <p><a href="https://github.com/dragao-verde">GitHub</a></p>
-        <p><a href="mailto:joseerickdesouzalira@gmail.com">E-mail</a></p>
-    </footer>
+    <footer></footer>
 </body>
 </html>
