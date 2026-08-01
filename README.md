@@ -1,52 +1,32 @@
 # 📁 Portfólio Pessoal - Atividade Individual
 
-> **Atividade individual** - Portfólio em HTML
+> **Atividade individual** - Portfólio em HTML e CSS
 
 ---
 
 ## 📋 Descrição
 
-Você deverá criar um arquivo HTML com a estrutura de uma página web que represente seu portfólio pessoal. Nesta primeira etapa, **não será permitido o uso de CSS**, ou seja, o foco deve estar exclusivamente na organização do conteúdo com HTML.
-
-> ⚠️ **Observação:** Algumas tags descritas aqui ainda não foram apresentadas, pesquise sobre essas tags antes.
+Este projeto é um portfólio pessoal construído em duas etapas. A primeira focou exclusivamente na estruturação semântica do conteúdo utilizando HTML. A segunda etapa implementou a identidade visual e o design responsivo através de uma folha de estilos externa (CSS). O objetivo é apresentar informações pessoais, formação acadêmica e projetos desenvolvidos, com uma interface agradável e com a "cara" do desenvolvedor.
 
 ---
 
-## 🏗️ Estrutura Obrigatória
+## 🏗️ Estrutura do Projeto
 
-A página deve conter, no mínimo, as seguintes seções:
+A página é dividida nas seguintes seções principais:
 
 ### 1. Cabeçalho (`<header>`)
-- Nome completo
-- Título ou profissão (ex: "Desenvolvedor em formação")
+* **Identificação:** Nome completo e título profissional ("Desenvolvedor em formação").
+* **Redes Sociais:** Ícones com links para LinkedIn, GitHub e E-mail.
+* **Mídia:** Foto de perfil.
+* **Apresentação:** Breve texto introdutório (Sobre mim).
 
-### 2. Sobre mim (`<section>`)
-- Um pequeno texto de apresentação pessoal
-- Formação acadêmica
-  - Lista com cursos, escola/universidade e período
+### 2. Formação Acadêmica (`<section>`)
+* **Formação Principal:** Lista de cursos de longa duração (Técnico e Graduação).
+* **Formação Extra:** Lista de cursos complementares e certificações.
 
-### 3. Experiência ou Projetos
-- Pelo menos 2 itens (projetos fictícios ou reais)
-- Cada item deve conter:
-  - Nome do projeto
-  - Descrição breve
-  - Habilidades
-  - Lista de habilidades (ex: HTML, lógica de programação, etc.)
+### 3. Experiências e Projetos (`<section>`)
+* **Cards de Projetos:** Exibição de projetos reais/fictícios (ex: Ateliê Arte em Costura, Festival de Inverno).
+* **Detalhes:** Cada item contém o nome do projeto, descrição, habilidades utilizadas (HTML, CSS, Git, Lógica de Programação) e link para o repositório ou página em produção.
 
-### 4. Contato (`<footer>`)
-- E-mail
-- Link para redes sociais (mesmo que fictícios)
-
----
-
-## ✅ Requisitos Técnicos
-
-- [ ] Organizar o código com indentação adequada
-- [ ] **Não utilizar** `<br>` para espaçamento (usar apenas quando fizer sentido semântico)
-- [ ] **Não utilizar** CSS ou JavaScript nesta etapa
-
----
-
-## 📝 Observações
-
-> 💡 **Dica:** Use tags semânticas do HTML5 para uma melhor estrutura e acessibilidade.
+### 4. Rodapé (`<footer>`)
+* Fechamento da página.
